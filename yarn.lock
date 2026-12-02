@@ -1649,140 +1649,140 @@
   dependencies:
     defer-to-connect "^2.0.0"
 
-"@theia/ai-anthropic@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-anthropic/-/ai-anthropic-1.77.0.tgz#b64ef479ba0612a6202a572e501b62a21994fc66"
-  integrity sha512-8z9bvbtIqX3UtO+JuM5TEHllCVMKbQRkfBI8OsLnwY5FS+oNFidhqXX4wMqCJ+LtTm/7a/48GCai4hwU5Wxs1w==
+"@theia/ai-anthropic@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-anthropic/-/ai-anthropic-1.77.1.tgz#0f444592531ff581967e20802c8176a207ebcc85"
+  integrity sha512-tBwi2oJFE7QNj9/aRkBVJvhvHfAgdTiBmua3Fmf9qO8nlzq6iMaThcSNt1TI1GxvQcwYlQ/VlmgMcYJq6h8H9w==
   dependencies:
     "@anthropic-ai/sdk" "^0.93.0"
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-chat-ui@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-chat-ui/-/ai-chat-ui-1.77.0.tgz#a9ccddbba5530a12f793e58809a37780211a5f27"
-  integrity sha512-LFeWN+V6WfQyqhxIsQVmrHc+3qKBoF6MuH3cA+p4PMCWwWYqOBeyMyADN/nrkp1rlC3igFfO+rZCfkpeCx4r2A==
+"@theia/ai-chat-ui@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-chat-ui/-/ai-chat-ui-1.77.1.tgz#4dcfc57a60fa133145155ab1c990c062b6325e43"
+  integrity sha512-J5K/ZHKTjVUDC5ato4LDlifexR9XVILeTYO0hRgBDnBihgtFPwlMmrPtUykKLCoeoPpLNNqwfsdoH0igCWiSpA==
   dependencies:
-    "@theia/ai-chat" "1.77.0"
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/editor-preview" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/ai-chat" "1.77.1"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/editor-preview" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/preferences" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/preferences" "1.77.1"
+    "@theia/workspace" "1.77.1"
     mermaid "^11.17.2"
     tslib "^2.8.1"
 
-"@theia/ai-chat@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-chat/-/ai-chat-1.77.0.tgz#7ded6d9c06c5656b39bc2d1369012a8c492bb669"
-  integrity sha512-uQJ5FFgGTOB/Bj083e3PW4bcmGFGEludpvSXcTXjlHbfjr4KhGL4pGLy37HRpzmzyXfRmnafZCNlg+HjHiDmNw==
+"@theia/ai-chat@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-chat/-/ai-chat-1.77.1.tgz#1222a5740f73672bf8319db9266d1a4788034cc0"
+  integrity sha512-3/o8OQyQ4j5/1w328sit4kTKQ94xLgifAIcxp283795OW24ZOTqwJj6OP0uklUm8MBEppKpFQhRDp7ek4ZmHMA==
   dependencies:
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/file-search" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/file-search" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/workspace" "1.77.0"
+    "@theia/workspace" "1.77.1"
     js-yaml "^4.3.2"
     tslib "^2.8.1"
 
-"@theia/ai-chatgpt@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-chatgpt/-/ai-chatgpt-1.77.0.tgz#56e9c94b6975ddcd214895bf73b95a88d4857605"
-  integrity sha512-hX/YDBNflvY1dqcipqGbokEhqzewbCKgN2rJW70LVrOt13k4lYR2QdheCMmHbD//3bwcl4xZHoY3IqNnqganbQ==
+"@theia/ai-chatgpt@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-chatgpt/-/ai-chatgpt-1.77.1.tgz#f4ac47c0b95855e8b27c63554d449dc766d19e90"
+  integrity sha512-fVewBwL88m5h6OdwA9UgPOgJZIpJ/45LauJgSXGsYXm+aTebu74Qkr8+VdbZBitKmMx2epSZ1vQ5Absr2SWm0Q==
   dependencies:
-    "@theia/ai-core" "1.77.0"
-    "@theia/ai-openai" "1.77.0"
-    "@theia/core" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/ai-openai" "1.77.1"
+    "@theia/core" "1.77.1"
     openai "^7.34.0"
     tslib "^2.8.1"
 
-"@theia/ai-claude-code@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-claude-code/-/ai-claude-code-1.77.0.tgz#135d6afa4881e4adec5c1250316c5fd2a517fb7a"
-  integrity sha512-HbUCtSv8ZyqDfrY3CusZprexB5BQyVgdHCH8IK5Rg4MQC9dyzXihcgJC3c/O5mXQkqUZHKRsrTNzBYx19OATcg==
+"@theia/ai-claude-code@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-claude-code/-/ai-claude-code-1.77.1.tgz#77daef86188f2c47d4bd0bedb62151710fc7211a"
+  integrity sha512-O2ElwTxktO/BgRUEPBqmlGmvDH+IXWalSF/PqslEif3Wy3t3N7C0GBROvujn3lpCBRnuGbI6sSRZQ5U26tfTvw==
   dependencies:
-    "@theia/ai-chat" "1.77.0"
-    "@theia/ai-chat-ui" "1.77.0"
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
+    "@theia/ai-chat" "1.77.1"
+    "@theia/ai-chat-ui" "1.77.1"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/output" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/output" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-code-completion@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-code-completion/-/ai-code-completion-1.77.0.tgz#5a191a56a6b7495fc071fe59068738936b0baa93"
-  integrity sha512-2lgEvlMcbj9rPJqoQ+zJsprtjAEf0x2zGHjmtXNSibVANIfjC5675O01xyeeVW6iXiBa1zCuz2RuyZxpYPT0dQ==
+"@theia/ai-code-completion@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-code-completion/-/ai-code-completion-1.77.1.tgz#886c3e5aa4f1c1902a2763017948ff3a3f93718d"
+  integrity sha512-S3RK0jl0BiZToTcmHJlw9fqW2s5t58mNcev6f/z5LZ7lX1Vi0TTuYsA0n3oet2hxwQYFXzeLgSvgsKmnyuw09g==
   dependencies:
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/filesystem" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/filesystem" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/output" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/output" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-codex@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-codex/-/ai-codex-1.77.0.tgz#e4b89f179f63ab19792c3521fd778263f0b66c88"
-  integrity sha512-xwCmySyy9N6u1BUyKRRivzbaSm91cc+1KXRwRRWvdJMTvvR/ZYkghB1bPBHSI/aXB+8ifnaTaljx7OGIa+IsgQ==
+"@theia/ai-codex@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-codex/-/ai-codex-1.77.1.tgz#8bc37239afb60e63cd4a3437eb7259b6a1ce11a0"
+  integrity sha512-byL8DeCOWvr6LFIswJCbtw6sNaFWl5f5BgT1gTbkrKcKjF/jlRTOs+Ok5NWr/zxnB1saguLoPQmoWcr9cFrU+w==
   dependencies:
     "@openai/codex-sdk" "^0.49.0"
-    "@theia/ai-chat" "1.77.0"
-    "@theia/ai-chat-ui" "1.77.0"
-    "@theia/ai-core" "1.77.0"
-    "@theia/ai-openai" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
+    "@theia/ai-chat" "1.77.1"
+    "@theia/ai-chat-ui" "1.77.1"
+    "@theia/ai-core" "1.77.1"
+    "@theia/ai-openai" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/output" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/output" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-copilot@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-copilot/-/ai-copilot-1.77.0.tgz#ac689a888b7ade387ab8304f5692164c4b72be0d"
-  integrity sha512-iI4npe5nQZPI3Y4/60/Jpqina4yJ1lFBp8zpxwyfCgcARyH1LgghpgqToIB74m14KHvKkO1czdCTKeBgc4RvaQ==
+"@theia/ai-copilot@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-copilot/-/ai-copilot-1.77.1.tgz#200b30ca143aec810870550b804f8d17cdf45be3"
+  integrity sha512-08aFGBSGz4jrrV+7f4WI01at+/WZpWrwThfe/M1cxMM3hqcjlj988BbhHyoC/R4pJc5HyPbXFVXFzhxSoOH/lA==
   dependencies:
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-core-ui@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-core-ui/-/ai-core-ui-1.77.0.tgz#4b4ac342a3f1a123e67547a81d9125031b051789"
-  integrity sha512-ip/JS7IMogkChT837IPZJ2StRLzhUDB9LFFHDU4nSTad8p33JMbmZzPhQYG6JzyiXXnfBaNodB52zUtOPax3Jw==
+"@theia/ai-core-ui@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-core-ui/-/ai-core-ui-1.77.1.tgz#7e379551c34a8bec207cfb1b2e9e46c08c5706f8"
+  integrity sha512-uBWcQ29UbmAktnd6CBgBUFqsyuVCa/WGAVhlO3fp5qPsXPfLiNK/xPMTAZT9NVw5qbpob/5y1BL3E5YDkRugZQ==
   dependencies:
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/preferences" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/preferences" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-core@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-core/-/ai-core-1.77.0.tgz#36616dff54123a51c390bb3b8e55d8e876a65bb2"
-  integrity sha512-+QZowv0lWqxMigQ+IqZo5QO75ae8gKdxg94XSE+ANFe81CLdanpkwHcEeizyyejNdPsV5iP/tIscCMI+ySReEQ==
+"@theia/ai-core@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-core/-/ai-core-1.77.1.tgz#cf083c2464a82bdabd90cec7a319e9af616cf936"
+  integrity sha512-oO9IYvIZBHGpCpOTSGbrlj3rUDxMDYWUVr0y8gPr3hiZXzU2w2V1CW6Hz75sQQGpN8TX3uOyVuIxbZn9YPVT2A==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/output" "1.77.0"
-    "@theia/variable-resolver" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/output" "1.77.1"
+    "@theia/variable-resolver" "1.77.1"
+    "@theia/workspace" "1.77.1"
     "@types/js-yaml" "^4.0.9"
     fast-deep-equal "^3.1.3"
     fast-json-stable-stringify "^2.1.0"
@@ -1790,216 +1790,216 @@
     tslib "^2.8.1"
     undici "^7.29.1"
 
-"@theia/ai-editor@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-editor/-/ai-editor-1.77.0.tgz#1d5e4dc576e07f2515f68e2dc68c143c75fe4b00"
-  integrity sha512-Bw7ZToAI8bKj8Tf2KW9Aud6GlXG7qLtBw+qkqX0wb40wWGtGSCRJNKO7votxyEM1M+20NjtpdSBOz6B5UuONhg==
+"@theia/ai-editor@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-editor/-/ai-editor-1.77.1.tgz#1e375d1b0ad7f4f617039b6f8daa77bb0a17cc9b"
+  integrity sha512-xIm0Q0McN1TBlBTtVczH/0afnEtbMwYJxYpdDEZsaNjlEOi34+/LYPGNle3Ly/FaspNl4R68oVSzKFwmn81QfA==
   dependencies:
-    "@theia/ai-chat" "1.77.0"
-    "@theia/ai-chat-ui" "1.77.0"
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/ai-chat" "1.77.1"
+    "@theia/ai-chat-ui" "1.77.1"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/workspace" "1.77.0"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-external-api@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-external-api/-/ai-external-api-1.77.0.tgz#a51e063e77d47c5bdf578127d4f11bd382f365a7"
-  integrity sha512-PL2Sl5K3uqLqav18dQKB+TjZxORL1ATv1A+vBKJY+Y2abF2VrgVyuTnx04TDBRaNygMuU12wOCe3bR+qAdEGvg==
+"@theia/ai-external-api@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-external-api/-/ai-external-api-1.77.1.tgz#9a42af6ddca58b35e72e535b23cd5307ae8ebe23"
+  integrity sha512-GpdGUG659VKwxbMjx+nFQS4keLIv5ZEpotk5zF/Os8E/q5nkBL3wgKCPk+1Tex1bRs9SQQg5dKQaapCTXFojWg==
   dependencies:
-    "@theia/ai-chat" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/external-api" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/ai-chat" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/external-api" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-google@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-google/-/ai-google-1.77.0.tgz#d2cfbb0a335c342e6a488cfb5695145413ef83ab"
-  integrity sha512-xF94fBuQ2m4JUcVhFZNdBBBWJxYHka5TE8d0BWWQrkqyotOAeYryNPcWRLYNfDAdhNMyCogQMVZWX/ppzSp6Lg==
+"@theia/ai-google@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-google/-/ai-google-1.77.1.tgz#f7aa5782032257e7588596c58163f370e37f700b"
+  integrity sha512-v/jhuixVPPZHArN/KXhS8KJ8N+PRjABeEMlerkdukoxRxmv/lW6I/FoUwqD1kNIoufkLz92tPBOJfKL6SWfSHA==
   dependencies:
     "@google/genai" "^1.52.0"
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-history@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-history/-/ai-history-1.77.0.tgz#2401f994d5cb79eeff81ec7d0eb2b993ea5fffc2"
-  integrity sha512-e/+MzDq8Qj5k5tR7FNUqZO8CMHkX+zbG43HVQbuY1J4ujFG5dHamWsnad/YqN86cssl9CriXP/FHWxMF8uoV4A==
+"@theia/ai-history@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-history/-/ai-history-1.77.1.tgz#e4c2763c6775bdbd16c9bf633b3c12416be2d263"
+  integrity sha512-G/OuKEQSjw3t7+L5TQQwam727XIERzgY+8MPKSPckePQewwmXTygOmhN09xFxD81OBxzZJD+yxaxBygtivpLqw==
   dependencies:
-    "@theia/ai-chat-ui" "1.77.0"
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/output" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/ai-chat-ui" "1.77.1"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/output" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-huggingface@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-huggingface/-/ai-huggingface-1.77.0.tgz#16a28784c8814d3bb9169771e07480ab2569f704"
-  integrity sha512-ecY8UPM2hg6h5BO5OFUw7shobNRdJ18sauON3ppeQVImZCFpk/fTCFhUxEIOp7INZTcXwg3o7mFQbyy8Z0HX4g==
+"@theia/ai-huggingface@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-huggingface/-/ai-huggingface-1.77.1.tgz#9100ba50f166420a0ab06a9ba78304977fa6b786"
+  integrity sha512-4EsTsYPMFAOyclXJauYQokVKCOMIVp5g6YgAXU56DZMidSd6+D+tual1rS6UjpAioKzhAPY5C5caN+MiUVQwzw==
   dependencies:
     "@huggingface/inference" "^4.13.30"
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-ide@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-ide/-/ai-ide-1.77.0.tgz#56cc7f1c8a9b701c5f033d1ec4196ef1bfcb3359"
-  integrity sha512-h0Q9WcRxrYC8tF29F3liPzCKA8GMwfraT1lGtLIp72gFT7LNwf7QTbvVHjwCJJNrn3kJVUOk8puE3eRMb8d+9Q==
+"@theia/ai-ide@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-ide/-/ai-ide-1.77.1.tgz#8468eda893b75a039bc95c3a5ee3fe79fb7687bf"
+  integrity sha512-FpvQPi/WkNMHLjb53XvFR0t0ZnN4z+6gX6h3r54DW37r/mI+ngn9KVb9uFWQ9fn5XFR0qa/JHHAky4gM9jWlFA==
   dependencies:
-    "@theia/ai-chat" "1.77.0"
-    "@theia/ai-chat-ui" "1.77.0"
-    "@theia/ai-core" "1.77.0"
-    "@theia/ai-core-ui" "1.77.0"
-    "@theia/ai-mcp" "1.77.0"
-    "@theia/ai-terminal" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/debug" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/file-search" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/getting-started" "1.77.0"
-    "@theia/markers" "1.77.0"
-    "@theia/monaco" "1.77.0"
-    "@theia/navigator" "1.77.0"
-    "@theia/preferences" "1.77.0"
-    "@theia/scm" "1.77.0"
-    "@theia/search-in-workspace" "1.77.0"
-    "@theia/task" "1.77.0"
-    "@theia/terminal" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/ai-chat" "1.77.1"
+    "@theia/ai-chat-ui" "1.77.1"
+    "@theia/ai-core" "1.77.1"
+    "@theia/ai-core-ui" "1.77.1"
+    "@theia/ai-mcp" "1.77.1"
+    "@theia/ai-terminal" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/debug" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/file-search" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/getting-started" "1.77.1"
+    "@theia/markers" "1.77.1"
+    "@theia/monaco" "1.77.1"
+    "@theia/navigator" "1.77.1"
+    "@theia/preferences" "1.77.1"
+    "@theia/scm" "1.77.1"
+    "@theia/search-in-workspace" "1.77.1"
+    "@theia/task" "1.77.1"
+    "@theia/terminal" "1.77.1"
+    "@theia/workspace" "1.77.1"
     ignore "^6.0.2"
     minimatch "^10.2.6"
     puppeteer-core "^25.1.0"
     simple-git "^4.0.2"
     tslib "^2.8.1"
 
-"@theia/ai-llamafile@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-llamafile/-/ai-llamafile-1.77.0.tgz#c1aad757af441d7cdde6c0d4cfc56e18cbcdcab8"
-  integrity sha512-pvyZEVsFtFguBGfllS6mSdV9tpUUupmM6kRDP4ivfPQQnBmxdTOpm3hU9gdtcWqtn7Hj2487sP8pD69CZ0dGCg==
+"@theia/ai-llamafile@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-llamafile/-/ai-llamafile-1.77.1.tgz#809c7619c051b9c2a0de5da33ccf1e2e5b045b8b"
+  integrity sha512-tS246Fe2TTQnm61yTP2ahxVy1m/y3jLF1ixCMtfCBRwOCQvYqGiSLr0Zs0tjQCxlP6YxT8n34CnQ2ftFiTNzPA==
   dependencies:
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/output" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/output" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-mcp-server@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-mcp-server/-/ai-mcp-server-1.77.0.tgz#ccb74801580791df90cfb9737dc7c684c4f1d1b9"
-  integrity sha512-3+RZ8BP/zqbyVDMqh7aL5F9EiuU4tbEaVLr6PCfGEmh1L2/ZAwINjfiDdQ4J+HRoxJDdXuLKuPZxHm+R5/e5/w==
+"@theia/ai-mcp-server@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-mcp-server/-/ai-mcp-server-1.77.1.tgz#ee948c81751e67490a9c3f68a5881bc1ba5545bd"
+  integrity sha512-YknygnbbuNMjlU8jyky1hLNmuDfeSpztwyvRvJxPsvXsjsiRXcj9nFHG2v+VDqTpAk0k4CLyvjzztUz/ELs4vA==
   dependencies:
     "@modelcontextprotocol/sdk" "^1.32.1"
-    "@theia/core" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
     zod "^4.4.3"
 
-"@theia/ai-mcp-ui@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-mcp-ui/-/ai-mcp-ui-1.77.0.tgz#ee508c6001be17a64650e90b2fa54426f57ee5f6"
-  integrity sha512-D6f3L1G7ZGltyPYXZr1dqyzbW1ih1ObEjwlfOWkD2mHujPuwVNiKArBZg+/H9EyrxbyA/HTzhVRLwciPKrIobA==
+"@theia/ai-mcp-ui@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-mcp-ui/-/ai-mcp-ui-1.77.1.tgz#988bde8b6ea88191665587c3e6765252f175dbe8"
+  integrity sha512-vQntNAmHhCixkHYmCLknr5CffiGo2c+YtTsl6WISDM5sE9N45PfIkn3VdE8e1w/eQibAnGY+mhDCgl6s2ej8JQ==
   dependencies:
-    "@theia/ai-core" "1.77.0"
-    "@theia/ai-mcp" "1.77.0"
-    "@theia/core" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/ai-mcp" "1.77.1"
+    "@theia/core" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-mcp@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-mcp/-/ai-mcp-1.77.0.tgz#f90e62b75938cda066d8405daed580d3ed687f94"
-  integrity sha512-sySwnlFlY16cZZ1+p+Bu3BT4D9VajTl+n8uxrLFqGM+ZcMPfNmIEO4om74/CqPSowrqTssZfI95mv/SsGrGtag==
+"@theia/ai-mcp@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-mcp/-/ai-mcp-1.77.1.tgz#b52ce83d1757bf66a11ad24ab86fb33e668a82e1"
+  integrity sha512-/1gtGdHFnCxWroS6OK+YR5lzw8xdF+m1Kn4mLLUuxE0DbepoBbffFvHptgabpUWPB6iObcV1oBG+KIXTELUFGw==
   dependencies:
     "@modelcontextprotocol/sdk" "^1.32.1"
-    "@theia/ai-core" "1.77.0"
-    "@theia/ai-core-ui" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/ai-core-ui" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-ollama@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-ollama/-/ai-ollama-1.77.0.tgz#c58b9cb12d059b7cd9e62fb84f68f3772f207336"
-  integrity sha512-ZoHoqNlfwCOBfNjVYTRoUsOxmu3OGTJZ/ij0li5V2yvSmIV7gH4kZe2nqta7Iuze3AieNRcSubsbWRy6RkCZ3w==
+"@theia/ai-ollama@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-ollama/-/ai-ollama-1.77.1.tgz#c61e1f23877a666ffc4a3674d7658cf195958ae6"
+  integrity sha512-pUIa+RxBwpn4alP+Rn/n6WgN7nIjU3W/L1zYmSTxR4fLTsdMTocnfyBn9mwmEVLqZgWNXVG/6mPxQtwU9FKW/A==
   dependencies:
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/workspace" "1.77.1"
     ollama "^0.5.18"
     tslib "^2.8.1"
 
-"@theia/ai-openai@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-openai/-/ai-openai-1.77.0.tgz#c70849a98c792bdbb411bbff2196c5046d4df1a1"
-  integrity sha512-Q/Et36TB0KGv+fwO/86O83hZ366sJ9dgo206tvnptGBflWLB3zeWT3f0PlXViFmNdRSXW8QgClYJmvAgFydY6Q==
+"@theia/ai-openai@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-openai/-/ai-openai-1.77.1.tgz#85e950cb3837892bfb466ab233bd34f7eb189166"
+  integrity sha512-xyPyLfONHshpTFejKGu7gUDMYOYFsQbmwRepVKTsAYWwElcHWYy0WwaREWxDSBXVcor40j9OvNw/mI6Gc6sMgQ==
   dependencies:
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/workspace" "1.77.1"
     openai "^7.34.0"
     tslib "^2.8.1"
 
-"@theia/ai-registry@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-registry/-/ai-registry-1.77.0.tgz#8874a9e5855fe9c3a15acbe5454b33abab1a90f3"
-  integrity sha512-+T0CzHXrC45KzUhSYm9ZGO2+pc0Z9NQrwx2qjNPtR0SQSflUIuXtkYqxDZP8sFCjRZdj4Mtb6LoQQ0bYsD3UaQ==
+"@theia/ai-registry@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-registry/-/ai-registry-1.77.1.tgz#4c999676ce67c35f5a4a39d208c169246c071931"
+  integrity sha512-K6Qk0PYnr4gek54Uykkd7KJl0tkqMhmem1fBz6gC1n09c5NnSD5pmPWrT9c/UOqeNh7Q+UPHK5UT1SwxZqkBYA==
   dependencies:
-    "@theia/ai-core" "1.77.0"
-    "@theia/ai-mcp" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/vsx-registry" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/ai-mcp" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/vsx-registry" "1.77.1"
     filenamify "^4.3.0"
     tar-fs "^3.1.3"
     tslib "^2.8.1"
 
-"@theia/ai-scanoss@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-scanoss/-/ai-scanoss-1.77.0.tgz#7da2391458ea2b79ff0e993349ce4b11a9bbc3f1"
-  integrity sha512-bX0GAAKin9Tz6JaPpmBcUFGJ0NF/9+EKKdVKGhAAGcLjGtwpa0IjE979963/Bj7tg9QU+cSPZcD9vaApEktdjg==
+"@theia/ai-scanoss@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-scanoss/-/ai-scanoss-1.77.1.tgz#ff8627baa5c1899616d466cd6df675456b0508da"
+  integrity sha512-LKnZdpB4D8K5JtoAnyCNYuylKzlJDhMKiS6KwfFPcsA4mW93hKd8rtfrszj69fDtL99sBKQ943rFrdFjJzg0lw==
   dependencies:
-    "@theia/ai-chat" "1.77.0"
-    "@theia/ai-chat-ui" "1.77.0"
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/ai-chat" "1.77.1"
+    "@theia/ai-chat-ui" "1.77.1"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/scanoss" "1.77.0"
+    "@theia/scanoss" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ai-terminal@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ai-terminal/-/ai-terminal-1.77.0.tgz#e09efac8543efe24535cb53fccc6e94151227c9d"
-  integrity sha512-jWL0g1L5hpHVNFzIOQ10/4NL3vfb27/0OWpcRO6D74WWg1bsMY0BP/lkIlCC2DFbo3gYDD/l5fPGC5bt1pmetA==
+"@theia/ai-terminal@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ai-terminal/-/ai-terminal-1.77.1.tgz#231f62d539159d8093d262cf6bb782a0d8a431b1"
+  integrity sha512-7rutkGLZF+AslZ6O41jFYU0BPHLEpL96gUyO9xCvbIbuFfsopR6d22RmJWkWIkfYY+4xYjVhXfL0E0FRFkYZrQ==
   dependencies:
-    "@theia/ai-chat" "1.77.0"
-    "@theia/ai-chat-ui" "1.77.0"
-    "@theia/ai-core" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/terminal" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/ai-chat" "1.77.1"
+    "@theia/ai-chat-ui" "1.77.1"
+    "@theia/ai-core" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/terminal" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
     zod "^4.4.3"
 
-"@theia/application-manager@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/application-manager/-/application-manager-1.77.0.tgz#67c9c0cdb3503f35fd17f3df756e01d59f00da06"
-  integrity sha512-kRJsQQ9iGqMZYpsnVnl3l+KfDbkenLYQWhsV6xVJdw3Txy5LFUiAh/4X97Rk7Hw407Nrmvqc7vCEOF6nWPqCVQ==
+"@theia/application-manager@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/application-manager/-/application-manager-1.77.1.tgz#2bcd40bbfc63a78491b2d4d4b500e8b6936bd594"
+  integrity sha512-cSdOTy/csKOQcmxA2nGOSARrk5TPqQJGXzzVnuLskAoKR7bYDOyyRBmhmKji/tYhq2oODtVKB1NPQczv61MbJQ==
   dependencies:
     "@electron/rebuild" "^4.2.1"
-    "@theia/application-package" "1.77.0"
-    "@theia/bundle-plugin" "1.77.0"
-    "@theia/ffmpeg" "1.77.0"
-    "@theia/plugin-utils" "1.77.0"
+    "@theia/application-package" "1.77.1"
+    "@theia/bundle-plugin" "1.77.1"
+    "@theia/ffmpeg" "1.77.1"
+    "@theia/plugin-utils" "1.77.1"
     "@types/fs-extra" "^4.0.15"
     "@types/semver" "^7.8.0"
     esbuild "^0.28.2"
@@ -2011,12 +2011,12 @@
     tslib "^2.8.1"
     yargs "^17.7.3"
 
-"@theia/application-package@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/application-package/-/application-package-1.77.0.tgz#454fe038ada63e8b74f1546e2787b4b9d738e483"
-  integrity sha512-NP9r90fZocaixFsI69vqgQgbAOVqhRkQpIoek0+dCBI9xLBsDhgcNm9imbXAhvk6gg1SxPRRirEDoEHl5I8iFA==
+"@theia/application-package@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/application-package/-/application-package-1.77.1.tgz#828d456be7b1ec92ababd402281844764386a035"
+  integrity sha512-L+CVbWCcKBgWrDCjBVWG2SeEZoCsl3emexy8A5aioT8BuMWszdfntT1unA4QCtRwU35ruZL00Q2+QKm8EVtrNQ==
   dependencies:
-    "@theia/request" "1.77.0"
+    "@theia/request" "1.77.1"
     "@types/fs-extra" "^4.0.15"
     "@types/semver" "^7.8.0"
     "@types/write-json-file" "^2.2.1"
@@ -2029,49 +2029,49 @@
     tslib "^2.8.1"
     write-json-file "^2.3.0"
 
-"@theia/bulk-edit@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/bulk-edit/-/bulk-edit-1.77.0.tgz#f46ad1702a6dc36d94e390db06cf45935ed8928f"
-  integrity sha512-RnjjEcSzR4V3PE8KChAQ0+rojx3Lsvt52c/uaQMSxemBZkSV1hoFm/EzLRNUED+uA8idt5YaPekDpMfsUsI0Cw==
+"@theia/bulk-edit@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/bulk-edit/-/bulk-edit-1.77.1.tgz#3d6422650f7a0308d2117b952d4a617561fd6489"
+  integrity sha512-mIi6mCrslSm9qZS7Xxq80yaXp4Dzw92OSp0YtKSHFay0ZNUBwWu4rs88mpy6dgtGOQiVeJw/ieg3swqbgWrg6g==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/workspace" "1.77.0"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/bundle-plugin@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/bundle-plugin/-/bundle-plugin-1.77.0.tgz#45cf37e165aa2c21ffd79307e3a74661f9a094d0"
-  integrity sha512-y28XAWevwS+eQMpHmiqiLoQgXvijwVH1Rt/+2ycurCM+SQDERqCUVaS62utIMauroXA7zXEvM7ydZVXdBxHVbg==
+"@theia/bundle-plugin@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/bundle-plugin/-/bundle-plugin-1.77.1.tgz#ac3e5f08e413b7d3cea4df8691e2fe1008b2075c"
+  integrity sha512-8ndbJy7nEMzNgQRDTrVUaGoGhMpIWMoJlwXqYQnnts1hGU5+VSZgEtffFgusgqIvfpi9CCxyUklXMSb5osgGIA==
   dependencies:
     detect-libc "^2.1.2"
     resolve-package-path "^4.0.3"
     tslib "^2.8.1"
 
-"@theia/callhierarchy@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/callhierarchy/-/callhierarchy-1.77.0.tgz#14e8cde8b79a03a486ca9824f0d6dfa2f7796628"
-  integrity sha512-9ZpBPjuQpafr3cpTAT6x/tSXWwhNl+EGkjP7dd3hGNam0pGKIBGN6C1GIE7nragmqUoadkkvhoK1vUdQKFMvtA==
+"@theia/callhierarchy@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/callhierarchy/-/callhierarchy-1.77.1.tgz#c52b17c777447b1a072d59af9e08c12ce7f49fbc"
+  integrity sha512-RxCToFA1n9Uz+ZQFK2bFGncAfqSDDoK1LbOSgBAMonFLO4BvXkMY3yPHb3RC8syByqSRL/qg2y9PgMqkvk8krg==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
     ts-md5 "^1.3.1"
     tslib "^2.8.1"
 
-"@theia/cli@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/cli/-/cli-1.77.0.tgz#6927ffe2d329ac79dd6f0f1595da2d954d2193a4"
-  integrity sha512-xpPE961FA8To8NrwAehDUEEgUJaiOFceqEqFLvHtjRtGXsmbc+frQlyBJ3CLpBzE3Fo1uFemkkHUjdyUD1Il1A==
+"@theia/cli@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/cli/-/cli-1.77.1.tgz#59c32d0d71818bc8872c1cbbfb14b1f2ee7cec7f"
+  integrity sha512-FQdVGDOafIe2rUkdSryg6ql3sK8BOtLkt6djX4/E9CMweeJmB97fDxQQjgYPvOOrIYeoslWXMPPiO55iyyjjzQ==
   dependencies:
-    "@theia/application-manager" "1.77.0"
-    "@theia/application-package" "1.77.0"
-    "@theia/ffmpeg" "1.77.0"
-    "@theia/localization-manager" "1.77.0"
-    "@theia/ovsx-client" "1.77.0"
-    "@theia/request" "1.77.0"
+    "@theia/application-manager" "1.77.1"
+    "@theia/application-package" "1.77.1"
+    "@theia/ffmpeg" "1.77.1"
+    "@theia/localization-manager" "1.77.1"
+    "@theia/ovsx-client" "1.77.1"
+    "@theia/request" "1.77.1"
     "@types/chai" "^4.3.0"
     "@types/mocha" "^10.0.10"
     "@types/node-fetch" "^2.6.13"
@@ -2095,17 +2095,17 @@
     yargs "^17.7.3"
     yauzl "^3.4.0"
 
-"@theia/collaboration@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/collaboration/-/collaboration-1.77.0.tgz#85dbbc90efd3474f6c256803eaeb2a8efffc213e"
-  integrity sha512-ObOGqO2xvX8vmf4+KXU6rvT9ehzUK61RF/Yc0Quqc0ibTL0zBgS0icRym3wEJtrbIccLSRTKzMFh9B4Hxw3Ktg==
+"@theia/collaboration@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/collaboration/-/collaboration-1.77.1.tgz#16086652f7ddc4e379f3c976997312f624b6f01e"
+  integrity sha512-XJaqTPTeUd6BDe4im6nVw0mV+HqwF5XqzUZuEMOnzUNqYAwFP/PcVz+oxarQ5iw9MSysAthF0J2AiZgy+hhvog==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/workspace" "1.77.0"
+    "@theia/workspace" "1.77.1"
     lib0 "^0.2.119"
     open-collaboration-protocol "0.3.0"
     open-collaboration-yjs "0.3.0"
@@ -2114,22 +2114,22 @@
     y-protocols "^1.0.7"
     yjs "^13.6.33"
 
-"@theia/console@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/console/-/console-1.77.0.tgz#820918501f7ae2678c2adc2b1c40d8c2d70d429a"
-  integrity sha512-e2mAXDUidAk65nhEe+iGNaOGibk7y+TszBsmWy5WYnM1pbxmxNRhe0opuDY8JQosNqp5WDFfD6p0LRe4LiTbMQ==
+"@theia/console@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/console/-/console-1.77.1.tgz#dd66a9f2f2b9db8ebbc834abfc319dff8b2f45d3"
+  integrity sha512-fMjHGwHFOJv707NOKnXGuxSnu2uWaUWXRV52FcwqwlNjPcKYY0HWdJlV0ObcamEbJoKCxyHYijbUOtab3CkvqQ==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
     anser "^2.3.5"
     tslib "^2.8.1"
 
-"@theia/core@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/core/-/core-1.77.0.tgz#70f693e6a5592dcc74d3506f39ce0be0a53cb5fd"
-  integrity sha512-cJ6JAZNj9kk0u7J6jz+7A0immPf3mtxZ3He4cZW7gAGIBrRWS5v/jAlOHOfaILcg2SUDWh/chjZsatKncaVQTA==
+"@theia/core@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/core/-/core-1.77.1.tgz#1dfb4be517140f2d278071a5fd67ac36f204e2d6"
+  integrity sha512-CGoaAiyNOdlf5+5RKA/l9y9KgzgWmk9wDYk0C+TSSDLk5rmWdT+CJ3jd8yspA96XvWC0OPrj0vMcRaoARFUcHg==
   dependencies:
     "@babel/runtime" "^7.29.10"
     "@lumino/algorithm" "^2.0.5"
@@ -2143,8 +2143,8 @@
     "@lumino/virtualdom" "^2.0.5"
     "@lumino/widgets" "2.7.5"
     "@parcel/watcher" "^2.6.0"
-    "@theia/application-package" "1.77.0"
-    "@theia/request" "1.77.0"
+    "@theia/application-package" "1.77.1"
+    "@theia/request" "1.77.1"
     "@types/body-parser" "^1.19.6"
     "@types/express" "^4.17.25"
     "@types/fs-extra" "^4.0.15"
@@ -2197,119 +2197,119 @@
     ws "^8.22.0"
     yargs "^17.7.3"
 
-"@theia/debug@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/debug/-/debug-1.77.0.tgz#dffe615b6ad920b657bdda71f8b49c6fb99fa9dc"
-  integrity sha512-iI0oQD80l3I7aRbaDBTXnWSQKMd/SymJxUL2S9/NJbnMwDB/4NY3WWxz1J02Ab2wrasXGWcRTaGlP0GxaBpVDA==
+"@theia/debug@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/debug/-/debug-1.77.1.tgz#3def6fe70305254e062292974eb3119150fdee75"
+  integrity sha512-rPmve8JVutWvR44wHU+xDa/t82Jck3O1GRf74/PILw1QQrMU4hsLURTduvRbVgTbhl3uXOt0TqMUPy7YwvsB2A==
   dependencies:
-    "@theia/console" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/markers" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/console" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/markers" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/output" "1.77.0"
-    "@theia/process" "1.77.0"
-    "@theia/task" "1.77.0"
-    "@theia/terminal" "1.77.0"
-    "@theia/test" "1.77.0"
-    "@theia/variable-resolver" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/output" "1.77.1"
+    "@theia/process" "1.77.1"
+    "@theia/task" "1.77.1"
+    "@theia/terminal" "1.77.1"
+    "@theia/test" "1.77.1"
+    "@theia/variable-resolver" "1.77.1"
+    "@theia/workspace" "1.77.1"
     "@vscode/debugprotocol" "^1.68.0"
     fast-deep-equal "^3.1.3"
     jsonc-parser "^3.3.1"
     p-debounce "^2.1.0"
     tslib "^2.8.1"
 
-"@theia/dev-container@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/dev-container/-/dev-container-1.77.0.tgz#56a6bf48ca684dc3cd4fcae5ddc3856fb6178471"
-  integrity sha512-6pwiRO1JvSwtzNWrfEozZzo1xbOUb1nwRNog5MxWhzFLJyYa3MgtzzonT4Hb91pgK4fhQDOFqZydjkeXkLa+lg==
+"@theia/dev-container@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/dev-container/-/dev-container-1.77.1.tgz#c29a1a55cfecdea584c95e93e232855128db647c"
+  integrity sha512-gwiSJSffA7wOScVTUVfmB8oJaiP8cnqTlnkRb2z1/IDWOGFWyO9IJ7p4Ppj+VXoKc0M3iUYseofucdVPpIKfOw==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/output" "1.77.0"
-    "@theia/remote" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/output" "1.77.1"
+    "@theia/remote" "1.77.1"
+    "@theia/workspace" "1.77.1"
     dockerode "^5.0.1"
     jsonc-parser "^3.3.1"
     tslib "^2.8.1"
 
-"@theia/editor-preview@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/editor-preview/-/editor-preview-1.77.0.tgz#d5d7605bda1109c004b0318db2c02f975e180d4d"
-  integrity sha512-xzwL0/L/nPFQ1/l3ERWf3ex8q0r4CX7I41uWjrBLjdISc2dVpNTd46W5fM4Y0sLnPIL0JZANEfYVe4SDl7iODA==
+"@theia/editor-preview@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/editor-preview/-/editor-preview-1.77.1.tgz#193b22b76be97e0e02f678dfe5a05e17e38d9ba8"
+  integrity sha512-RwzQ5gyZlrzPhta2eb4BRqwjp6Y8cyzgN96w1GR4QMV788xhPIiuGHzwrc1hIXEDNeWSnXaIfDQN7O1Pws5I/Q==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/navigator" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/navigator" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/editor@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/editor/-/editor-1.77.0.tgz#aa314bfadd5aef7d173b4008e3102f021d0d6be6"
-  integrity sha512-gynEeXm0TkvImU8LteYr9hY0FnkrKpv86JlSk3O/Nh86TJ0mh6e0NE7zfljdbRwCwnTZzKlc7yhHTtInHZaJDA==
+"@theia/editor@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/editor/-/editor-1.77.1.tgz#29889bd39997c57691aa458d13260d45d14549a5"
+  integrity sha512-9Pc92pA2w6gq/qjui4I6qDbuS4rC+ffzXeEVkxWhlgUG7eY2FosQc1iCAHvgMYbTKnz9PFI9nM++MExnRr496Q==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/variable-resolver" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/variable-resolver" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/electron@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/electron/-/electron-1.77.0.tgz#e33e003db42fa8b48c74d2209070b158ee4dc647"
-  integrity sha512-OjG1MIcbsgHMx/IS+yiQi7wd4eIf0CGGpl1ZNFT9MLQEfow3n9jfEmCuN2TF6EPSk1bj858asztBZeXWpmAc9Q==
+"@theia/electron@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/electron/-/electron-1.77.1.tgz#3a02cda80069c4d30a08d7f4506078bd8740e83f"
+  integrity sha512-MpdNPixoaTznyifm7giiswynp6vFxlnBTxXdWpKsjp1CnzbIC2P267t8giajl5ioPIIfzreSjGVh0YofUz0ywA==
   dependencies:
     electron-store "^8.2.0"
     fix-path "^4.0.0"
     native-keymap "^2.5.0"
     tslib "^2.8.1"
 
-"@theia/external-api@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/external-api/-/external-api-1.77.0.tgz#f0542ce98963722643dc3e215d0a9a740ada2462"
-  integrity sha512-kL5qJ2WHLOxjCtmV/NGCsTQksJOugnCDznJNaroo3R6/EUA1+zJ9S/P4UaKxCMdEjTQSvt4Ny4F5pfe4K+99UA==
+"@theia/external-api@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/external-api/-/external-api-1.77.1.tgz#412f1c0d6173099720ba2aa5d292cb09305d42c9"
+  integrity sha512-/f+8COLGdSS0RjlKPf0UZezdIX1ZpFGyqGtyVqhB+gI8ghQjdMm9Tt3DEYn7BtoWAtc+7wdQDSLRzLofkMqShg==
   dependencies:
-    "@theia/core" "1.77.0"
+    "@theia/core" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/external-terminal@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/external-terminal/-/external-terminal-1.77.0.tgz#53c1c5abad6a74e93dd73cd8dd9ba71ee7a279ee"
-  integrity sha512-KkjHhijXAGBaZQfjetXsaVAFp0q1cR8lAQUXRxN4rGbaBJShi45CKEgksUYiB9KPPTkdvsaekZTWejROFWINIQ==
+"@theia/external-terminal@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/external-terminal/-/external-terminal-1.77.1.tgz#9995dfb75a92889d9c465aad6bc6ee3ac0d9fc23"
+  integrity sha512-vWA5cwlKL8eHrTuh7JrfGUinwRrUwBySZ0sVQnp3mAXEaXU9fvpW8hLB5McLylJHOHZc0JIWqQ6257gXxd9QYw==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/ffmpeg@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ffmpeg/-/ffmpeg-1.77.0.tgz#a240461704f9d3c920131b6c7ceee0d4f4f8c825"
-  integrity sha512-3b9laxM8QOC8u2ADgYm5EDNUh5SoDDnUT6GbGh1YIkp2R+h9w/trMXdFWYXZ9/jCI0FNsmTetCunakcMwTf2yQ==
+"@theia/ffmpeg@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ffmpeg/-/ffmpeg-1.77.1.tgz#742cfd79086bea95e5e1fd53bc52eb236dc9a0f7"
+  integrity sha512-AlwVuYX5PY5r6ruc9XvnAPmYLxV7vqrqFDnl8PVc9j5XAxD8mMmCnPWkAxZcX/IIKg98gYIkkXE1rXQ7buUuJA==
   dependencies:
     "@electron/get" "^2.0.3"
     tslib "^2.8.1"
     unzipper "^0.9.15"
 
-"@theia/file-search@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/file-search/-/file-search-1.77.0.tgz#4e7153240a0aa828b4317d293c3b3f47435d52fa"
-  integrity sha512-ppZUSqftH777Vg7yrodxK93xEbvSIqt1gxGIo7xja3KQlwYsODHJCL0LohojIMeLEVfykbbugBVGLu2HxJkikA==
+"@theia/file-search@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/file-search/-/file-search-1.77.1.tgz#71a2cc1d2b3132dca646d19df46a8e7be6af6739"
+  integrity sha512-8hx0gmPmbRyzjKsjWMdKNFI5vG+BwkCT09IZ+YkSVcTfE3wu40LnOk60HHVS2GCYKekCWKSkNhhSqSlqacxJAg==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/process" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/process" "1.77.1"
+    "@theia/workspace" "1.77.1"
     "@vscode/ripgrep" "^1.18.0"
     tslib "^2.8.1"
 
-"@theia/filesystem@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/filesystem/-/filesystem-1.77.0.tgz#803b1c3ac3e6bccb35649b48cbea6a268345d5ad"
-  integrity sha512-YHX3Pe04ODv1MvDzglJ2XxbOry4ym0lNgUnuue1CEIzzKNjOPn6xBvlmg+GfrS8INHWpmBLN3iw2ycIBBmwQYw==
+"@theia/filesystem@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/filesystem/-/filesystem-1.77.1.tgz#1bbb280b4b232da64de411e1e42fd628dc2c07c3"
+  integrity sha512-KHmT421P+bRESxNw738ZxzEpKRaIOhPw4V75xqsp5w3A9YsVQBuJ0kK2wI/dBSioa289DQOMVR+zVKeVkSHUZw==
   dependencies:
-    "@theia/core" "1.77.0"
+    "@theia/core" "1.77.1"
     "@types/body-parser" "^1.19.6"
     "@types/multer" "^1.4.13"
     "@types/tar-fs" "^1.16.3"
@@ -2331,36 +2331,36 @@
     vscode-languageserver-textdocument "^1.0.15"
     yauzl "^3.4.0"
 
-"@theia/getting-started@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/getting-started/-/getting-started-1.77.0.tgz#51b59448579cf56917f48af7be57afc2f420ae78"
-  integrity sha512-TCkrVYwcKaH6AduSlvO63xl3206hH8JEeNCxek+5Oc5WJce185Xn7MANYINu6SK+qZeyCawEvE8xeKsIVJpxpA==
+"@theia/getting-started@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/getting-started/-/getting-started-1.77.1.tgz#f4643125595904b9707d21686217602bb8d0010d"
+  integrity sha512-bOl5zUvQA4DNsGeF7VVE0qhUYs/7Vp5cm7CX68bI4r4KZDOLgtokVP3e1Miv1rsLqRpC2WXAcN8E4qBaqS3D3g==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/keymaps" "1.77.0"
-    "@theia/plugin-ext" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/keymaps" "1.77.1"
+    "@theia/plugin-ext" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/keymaps@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/keymaps/-/keymaps-1.77.0.tgz#daba39c66296022bc59bd72401debf0906b12078"
-  integrity sha512-AzfaMTzWdhQ5Hbnjh3VpqKpIsNieOykm0h7psyUYsdteYfcT2oCyeCvL/vqfuda46gZlwRBAxQ9dybvLZ+Y+SA==
+"@theia/keymaps@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/keymaps/-/keymaps-1.77.1.tgz#523a67b5fb58c14663f02b95e7b130d9c4eba3e5"
+  integrity sha512-C9pKyLndYqBItHcO8aAkScRjAXXi77k1lql28CXC8ywBANYkvprow54bFMyjKVYkLkcR01FQD5As2lWRTkpGlA==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/preferences" "1.77.0"
-    "@theia/userstorage" "1.77.0"
+    "@theia/preferences" "1.77.1"
+    "@theia/userstorage" "1.77.1"
     jsonc-parser "^3.3.1"
     tslib "^2.8.1"
 
-"@theia/localization-manager@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/localization-manager/-/localization-manager-1.77.0.tgz#8f48fea921eaaaf14109c56249ac0208818f57cb"
-  integrity sha512-wB6Rs5/rE0LzBSNKgwdzE7os7Kg9VHCBS1gwS+T1BpOsshwzCKIvxXWM+DEOBd3Ns+bE4ol2Ovr67kF/1YnDug==
+"@theia/localization-manager@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/localization-manager/-/localization-manager-1.77.1.tgz#9ef5427c35a958892bcd0279c7b0fb10eb03d6e3"
+  integrity sha512-TfL3iDMt2tHCC1o2w0FF2OWfT6OpEjzA4d/ZRzXr/8gJ8MK9ke1sM/0ECdCKbGZM3YoVuiyzrGagbFeD/icxOQ==
   dependencies:
     "@types/bent" "^7.3.8"
     "@types/fs-extra" "^4.0.15"
@@ -2373,54 +2373,54 @@
     tslib "^2.8.1"
     typescript "~6.0.3"
 
-"@theia/markers@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/markers/-/markers-1.77.0.tgz#1fa42dc42f5c54599db94f682594f5c729e26dbe"
-  integrity sha512-3Syl2qPl+v17AUHIBzynk79QPweRGzcbYAR8Nu2YGG+Kh0GbPMoeBijzORsMbOKP+MTSdeuwNi9Yto1cEvUPFw==
+"@theia/markers@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/markers/-/markers-1.77.1.tgz#ee5885006ce2ff55ac0ef05d98a373f68bc73a2c"
+  integrity sha512-mGOygGLt10G3DDDH7QHxpevznvonWl1l3Y/Cgk4tNezrcYReh047EDd+oatsxv0OkWgi1SHYHucp686VOZBUkQ==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/memory-inspector@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/memory-inspector/-/memory-inspector-1.77.0.tgz#5406fb84a59ca8e960dc675c628f3b778080e825"
-  integrity sha512-s/iFGRGptIwMRAvdjXLv9/RRrIdFgX9PccMQdnzlA6Mc6Ekl6Djt8KO9dEqELPMdDF2KNMg25U6nqnoXdCTP/Q==
+"@theia/memory-inspector@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/memory-inspector/-/memory-inspector-1.77.1.tgz#37c778627284d1420f0e88d1fedf09897369197e"
+  integrity sha512-5HSsI5xtUGCNxS8pWW2ay45mTaq/KOISP9WxdQi+FMTeGZ+sMh/PJjjFWRAZ5frPdsjdY2brm/3EAKI4Fdk5jQ==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/debug" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/debug" "1.77.1"
     "@vscode/debugprotocol" "^1.68.0"
     long "^4.0.0"
     tslib "^2.8.1"
 
-"@theia/messages@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/messages/-/messages-1.77.0.tgz#b4276563b7597b77ffb1d0c8b6d5ff1724e59927"
-  integrity sha512-8lp/Iz4SDu4PePjfrep4S/YvNMwbd7RI93egYhTDArQ7phZZkiVyGqSA27Jl1QIm155xy+28AzLqrWcdkq2+PQ==
+"@theia/messages@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/messages/-/messages-1.77.1.tgz#e54828d8750e43a2e438f69ceed7c2e0426dfcf5"
+  integrity sha512-bXvzmqYzcos3sw/pqcQaeyw1o9W4pZqEhorUhZZB1w2niq06Dxdz+f3IhRIJOdSsJL5ZrXk2/BZVnhpkFKD0bA==
   dependencies:
-    "@theia/core" "1.77.0"
+    "@theia/core" "1.77.1"
     react-perfect-scrollbar "^1.5.8"
     ts-md5 "^1.3.1"
     tslib "^2.8.1"
 
-"@theia/metrics@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/metrics/-/metrics-1.77.0.tgz#04f8e96175545ee1f25e487566a8013bbf587e99"
-  integrity sha512-969Fc3LKmYg+ZJKCQgv1C3DI63VNIDUx7kwY18a/hl9DLhIHZxHgyBXaV396MXD2sYcRJueZVFbVNgZRjhlskw==
+"@theia/metrics@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/metrics/-/metrics-1.77.1.tgz#d1f442c4a235b01b8f94bf4a6f994f14c62fc0ba"
+  integrity sha512-EFc5YnDIgd41hr1Sz3jhw9oUE5L35r+gHlC/WN4rzURqq0m9tbC9IgXhVSIYU+AojuUj/Xmbm1L2MJ+dw/B1KQ==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/telemetry" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/telemetry" "1.77.1"
     prom-client "^10.2.3"
     tslib "^2.8.1"
 
-"@theia/mini-browser@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/mini-browser/-/mini-browser-1.77.0.tgz#0423bb73a7de7b7aabb817a2a864c334ee8ee6c2"
-  integrity sha512-dkUY/61wQ1n7O+jsQ7xZV+S4vYlTGQ2K/ubTcF9d3OhAeQ/Yfo0LVT+pSfI7yyGsRHhGE9SE4R5fOCoyQ+1FpQ==
+"@theia/mini-browser@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/mini-browser/-/mini-browser-1.77.1.tgz#ea0a7164e303570cfb343046b8625800a5204dcc"
+  integrity sha512-ZE45OLks46/u0+vouA8/yldURW7KENWISVncQgLWs6qjeTJtefHE/dzVceyJxpI4LlYjcLU3TGIF9xHfJctECA==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/filesystem" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/filesystem" "1.77.1"
     "@types/mime-types" "^2.1.4"
     mime-types "^2.1.35"
     pdfobject "^2.3.1"
@@ -2435,18 +2435,18 @@
     dompurify "3.2.7"
     marked "14.0.0"
 
-"@theia/monaco@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/monaco/-/monaco-1.77.0.tgz#aebffbbbd41706f343804cf1970062849816b60a"
-  integrity sha512-8rE6U2Z5Io9Ifab1TqyNeLKgE8U39FvwQHzjQpvy5Tcx7jTXJDonpLJ8AlIyBBpbmk9BuvQhUEMCN21vN4oQIg==
+"@theia/monaco@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/monaco/-/monaco-1.77.1.tgz#f5bc3b63af8d91ba2b29dc2c9385d0a910b63763"
+  integrity sha512-TrGzPbmG/EH/0SSh7oJjyXbcbGt2Dz7QP/YUcMtDHfua/rS0wWMcbE6jBNH1DniV27U0MVJsEBbBxItCej2J3g==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/markers" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/markers" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/outline-view" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/outline-view" "1.77.1"
+    "@theia/workspace" "1.77.1"
     fast-plist "^0.1.3"
     idb "^4.0.5"
     jsonc-parser "^3.3.1"
@@ -2454,135 +2454,135 @@
     vscode-oniguruma "2.0.1"
     vscode-textmate "^9.3.2"
 
-"@theia/navigator@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/navigator/-/navigator-1.77.0.tgz#1697731d1c0d007210d816b9f5b99352523abfbc"
-  integrity sha512-38Jab5UhXprUo4VNgdVvZlzXpljb9YJCWy/Y+i/Q56als6UYzR9Zcay1utowHGGqVUkYXbUnOkKee593hMvvtQ==
+"@theia/navigator@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/navigator/-/navigator-1.77.1.tgz#4179cc6c1f41e60e941a5546f3141a1eaf2a65af"
+  integrity sha512-I0FjFTyq0uBryXfL7D3Aj7R487Cwln/Wj22Lh68iBTkWLXI8VwdW9Bng9iuTJ/sk6jbp2lrRJ8c9VmlMhSlU3Q==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/workspace" "1.77.1"
     minimatch "^10.2.6"
     tslib "^2.8.1"
 
-"@theia/notebook@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/notebook/-/notebook-1.77.0.tgz#b0ccb2df910944621ff22d2565af0d95fea068bd"
-  integrity sha512-E2v7U+6Ve67yNBeqYpxWui54vaflPx7RshN0e+jVcBgfjItZ/aFoUtppKlEU9m07B79sw98AVTvXScwketPPPA==
+"@theia/notebook@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/notebook/-/notebook-1.77.1.tgz#eb2d50c1d0548a32e43a788b43eb14437c4c2827"
+  integrity sha512-FPXIr/5Hl1baW4of8LnVlvRqyp/M14Ein9YLnNRPVCSdmWMFY2NpABFsixajowYm6Jz8Gk7tT0sA2Te6UEuSgg==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/outline-view" "1.77.0"
+    "@theia/outline-view" "1.77.1"
     advanced-mark.js "^2.7.1"
     react-perfect-scrollbar "^1.5.8"
     tslib "^2.8.1"
 
-"@theia/outline-view@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/outline-view/-/outline-view-1.77.0.tgz#92142308d98538141d4531682c38bfbaf9c60a5d"
-  integrity sha512-X/jJVkR0roSNbd5di3x+2iNPZcqBsYwbbUWEX8CN+wXm79jV4nvKauRoQsCBTN2vHADHdkX60F1pkI5wU3A2TA==
+"@theia/outline-view@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/outline-view/-/outline-view-1.77.1.tgz#4f8c7d0a0da3dbe2b31168f44a2846e698901454"
+  integrity sha512-7ne3PwvVt1N/qSqYJP+yhYZWtUOF8FdJIiPT9tbcrRCkfhrLYtWEUZokk5Ku3aIHfOdKXfiUaxphMqyRhP+GYA==
   dependencies:
-    "@theia/core" "1.77.0"
+    "@theia/core" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/output@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/output/-/output-1.77.0.tgz#bd343f1ea8b34f5ff2b5caa4467b7ccc62f0927e"
-  integrity sha512-1eaGcH0j2Eh56whW+PFv72FemWkIGjxPTjenoiSXaaG6wPqAoGeFmj2Q7aTDyACAETCxj/YlHUIRhSr6tQ7P/Q==
+"@theia/output@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/output/-/output-1.77.1.tgz#59ef1483fabd92b78a4e8eb2a6d2de452d4953dd"
+  integrity sha512-QX9y6x+A0p727FV5mDp9boRNzERcIpQDm8rfh9vbk5w/KYwpVOHKw5YuBj1Rd5VMt6YfUvZeFLLivJ+CIibvdw==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
     p-queue "^8.1.1"
     tslib "^2.8.1"
 
-"@theia/ovsx-client@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/ovsx-client/-/ovsx-client-1.77.0.tgz#d91a55fdf29e7bd5683b002da432bd837c7d806f"
-  integrity sha512-hAd+ZtZLuy94mGLPSojRJNkkJoShCygjjv9PB2XON41/nqToxXd6jep9TeYAPV3XIOFcGXkG9GWlVJReJtfFHQ==
+"@theia/ovsx-client@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/ovsx-client/-/ovsx-client-1.77.1.tgz#1bee97f9f17f15c53e8313a84c87e33cb8ea0dad"
+  integrity sha512-/24uWYT9PhczjHC+2wOHamYyoUUbSg7+A0nPCCXhEKhEwOqPqSHBR+OuKnF1Ct9Wz1liYHR+IXhpCzgzgExqgg==
   dependencies:
-    "@theia/request" "1.77.0"
+    "@theia/request" "1.77.1"
     limiter "^2.1.0"
     semver "^7.8.5"
     tslib "^2.8.1"
 
-"@theia/plugin-dev@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/plugin-dev/-/plugin-dev-1.77.0.tgz#5cae707c0cf7e52831b8f61df4b59b2815d4351f"
-  integrity sha512-KsmvzCnSCb7CnA0JsAwXbxeBLi904hz+geZkJyHOLQmIK5sArluU1NKsfOT9Howch9GM0pBHK42jc/aVvnyaSA==
+"@theia/plugin-dev@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/plugin-dev/-/plugin-dev-1.77.1.tgz#7e9114e63b51da7a1165e60433f7450f39054737"
+  integrity sha512-359HWp9te9jqWHcaVw/Aulfe9VRHGMn4LnIHpdNcLf1rQ/h4NvD3DIKLtA/s7rZxEmXHC+59lr8pY/gMD1ZC4Q==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/debug" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/output" "1.77.0"
-    "@theia/plugin-ext" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/debug" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/output" "1.77.1"
+    "@theia/plugin-ext" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/plugin-ext-vscode@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/plugin-ext-vscode/-/plugin-ext-vscode-1.77.0.tgz#38962349e62db9fafaf0de690b8310da6fb48126"
-  integrity sha512-RKPGP7tRl8BYD8gB2w2/n7OKbN17z+FNCuGY4tesAnyU8iHDvz3MNZYA/A3x5P+tOYwOJYrSW10bOhDvR3I29A==
+"@theia/plugin-ext-vscode@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/plugin-ext-vscode/-/plugin-ext-vscode-1.77.1.tgz#102a0a012c71b3c1b044f9ebac8f0dd01a2aad26"
+  integrity sha512-RYmxOYcmkiM6KkbgEGtpCVtBcxm3ND7SMg61nPFLKh9cNlGh6XooUbcRk6shCebYLMcV9gR6i1CYbhLF4K0imw==
   dependencies:
-    "@theia/callhierarchy" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/callhierarchy" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/navigator" "1.77.0"
-    "@theia/outline-view" "1.77.0"
-    "@theia/plugin" "1.77.0"
-    "@theia/plugin-ext" "1.77.0"
-    "@theia/plugin-utils" "1.77.0"
-    "@theia/scm" "1.77.0"
-    "@theia/terminal" "1.77.0"
-    "@theia/typehierarchy" "1.77.0"
-    "@theia/userstorage" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/navigator" "1.77.1"
+    "@theia/outline-view" "1.77.1"
+    "@theia/plugin" "1.77.1"
+    "@theia/plugin-ext" "1.77.1"
+    "@theia/plugin-utils" "1.77.1"
+    "@theia/scm" "1.77.1"
+    "@theia/terminal" "1.77.1"
+    "@theia/typehierarchy" "1.77.1"
+    "@theia/userstorage" "1.77.1"
+    "@theia/workspace" "1.77.1"
     filenamify "^4.3.0"
     tslib "^2.8.1"
 
-"@theia/plugin-ext@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/plugin-ext/-/plugin-ext-1.77.0.tgz#5d9be754f48d3de1b075f16ec0a3fb66d2d9c6e8"
-  integrity sha512-kYnzXlXaHk8TioLzJCGLUjkSRuN0jOj5+Dc36zcD9PtoBCET/OFBqMTeJ6oYPjWHtXhUoX3dk6Fy7pDKBfEIWw==
+"@theia/plugin-ext@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/plugin-ext/-/plugin-ext-1.77.1.tgz#94416cfbdb0489a52deeb2fc8a0534470ddd1208"
+  integrity sha512-sw2sSAqsX+dApyM99P2IHnz7imcQYiPembHJ8YnSFCehP6INmQBIX/oD/ITAQHdBHLxbt8Jh2USRWPpnQ2hkgg==
   dependencies:
-    "@theia/ai-core" "1.77.0"
-    "@theia/ai-mcp" "1.77.0"
-    "@theia/bulk-edit" "1.77.0"
-    "@theia/callhierarchy" "1.77.0"
-    "@theia/console" "1.77.0"
-    "@theia/core" "1.77.0"
-    "@theia/debug" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/editor-preview" "1.77.0"
-    "@theia/file-search" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/markers" "1.77.0"
-    "@theia/messages" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/ai-core" "1.77.1"
+    "@theia/ai-mcp" "1.77.1"
+    "@theia/bulk-edit" "1.77.1"
+    "@theia/callhierarchy" "1.77.1"
+    "@theia/console" "1.77.1"
+    "@theia/core" "1.77.1"
+    "@theia/debug" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/editor-preview" "1.77.1"
+    "@theia/file-search" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/markers" "1.77.1"
+    "@theia/messages" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/navigator" "1.77.0"
-    "@theia/notebook" "1.77.0"
-    "@theia/output" "1.77.0"
-    "@theia/plugin" "1.77.0"
-    "@theia/plugin-utils" "1.77.0"
-    "@theia/preferences" "1.77.0"
-    "@theia/scm" "1.77.0"
-    "@theia/search-in-workspace" "1.77.0"
-    "@theia/task" "1.77.0"
-    "@theia/telemetry" "1.77.0"
-    "@theia/terminal" "1.77.0"
-    "@theia/test" "1.77.0"
-    "@theia/timeline" "1.77.0"
-    "@theia/typehierarchy" "1.77.0"
-    "@theia/variable-resolver" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/navigator" "1.77.1"
+    "@theia/notebook" "1.77.1"
+    "@theia/output" "1.77.1"
+    "@theia/plugin" "1.77.1"
+    "@theia/plugin-utils" "1.77.1"
+    "@theia/preferences" "1.77.1"
+    "@theia/scm" "1.77.1"
+    "@theia/search-in-workspace" "1.77.1"
+    "@theia/task" "1.77.1"
+    "@theia/telemetry" "1.77.1"
+    "@theia/terminal" "1.77.1"
+    "@theia/test" "1.77.1"
+    "@theia/timeline" "1.77.1"
+    "@theia/typehierarchy" "1.77.1"
+    "@theia/variable-resolver" "1.77.1"
+    "@theia/workspace" "1.77.1"
     "@types/mime" "^2.0.3"
     "@vscode/debugprotocol" "^1.68.0"
     "@vscode/proxy-agent" "^0.13.2"
@@ -2600,78 +2600,78 @@
     vhost "^3.0.2"
     vscode-textmate "^9.3.2"
 
-"@theia/plugin-utils@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/plugin-utils/-/plugin-utils-1.77.0.tgz#db79553f9c70889c842e4252a3c60cf85f7a8a37"
-  integrity sha512-a6OwUAG3eV7TNf2JAwUVChRcmxVvdO+7bKi3LKGQS70jr952sBvPL80keBYu7BW1qZLITqH//A2A5aMxNF35VQ==
+"@theia/plugin-utils@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/plugin-utils/-/plugin-utils-1.77.1.tgz#247d0302d9eaf6132bc9440f1827b7c8f6112052"
+  integrity sha512-fDMJdXLW6rhfrnfchicEt/+JBXL+HHptRrXtLzyRvJl1SYOOmugv/Hrkfh/JjEb0oanJDoaBQo6swVooPgdaww==
   dependencies:
     "@types/fs-extra" "^4.0.15"
     fs-extra "^4.0.3"
     jsonc-parser "^3.3.1"
     tslib "^2.8.1"
 
-"@theia/plugin@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/plugin/-/plugin-1.77.0.tgz#58be1fd68258f317f337dcfb4d8e7a5a6aa94b68"
-  integrity sha512-VGzBGxTzUXkCILGt9Pilt7OQp3pHEaIkxrgp7Z8rcQYttZIy6HJY4qRpFipy8H7/5Gy0T466FpBqVY0+VylfQQ==
+"@theia/plugin@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/plugin/-/plugin-1.77.1.tgz#447fa7adb83d1599595418f234398fc3ae955b89"
+  integrity sha512-/MYDUcSCVZdxqp/SoOlpMiUwaTi08gkCi2zw3+r2V4KeGOGY4fE6Y7Wp/w4j+wKqPPwqyIy2sCWhEba1c079zQ==
 
-"@theia/preferences@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/preferences/-/preferences-1.77.0.tgz#125af6b4e8925fb3fbc7a9d468a2ffaf3749e8c8"
-  integrity sha512-NBVw561ZqjSz179OtNbaKxBQd4zZZA3qBdYnZ2Y9huFYzXYeA93N+ce1o1bzmGMfTe6GtSBAgr06wC4qtzvnew==
+"@theia/preferences@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/preferences/-/preferences-1.77.1.tgz#bdcb4a055067343335f2ea541592e2fb5bb60e02"
+  integrity sha512-jE75sZYWkuQ2k/yAK2fNv+YPcWRHK0f+nlR3csFWIX03dsfkuvl3Q8S505maWH+33FrOXE8oOMiaxk1z1qAcwQ==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/userstorage" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/userstorage" "1.77.1"
+    "@theia/workspace" "1.77.1"
     async-mutex "^0.3.2"
     fast-deep-equal "^3.1.3"
     jsonc-parser "^3.3.1"
     p-debounce "^2.1.0"
     tslib "^2.8.1"
 
-"@theia/process@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/process/-/process-1.77.0.tgz#155a5ad3f98bd461650489e7c6e4c6b2b2a49ccf"
-  integrity sha512-7s08NfXdmzp9f5OwuggCsSp4U55JKb9iEC56g8b406Bsrn8NMej8phqQY5Ec5iza2O+Pkzyi2+4EGTgqhgRaCA==
+"@theia/process@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/process/-/process-1.77.1.tgz#b4bb0e24bd017c39ecfca36aa0c29bb42920b239"
+  integrity sha512-UlOeFV14s5Y55tWNZBhLcYMi1OH5pzLQFzNgPIIP4RSwUNSbNwCiJ0ksmtws1RlL0F9bpyw2McTP0RW+zNTOrw==
   dependencies:
-    "@theia/core" "1.77.0"
+    "@theia/core" "1.77.1"
     node-pty "1.2.0-beta.12"
     string-argv "^0.1.2"
     tslib "^2.8.1"
 
-"@theia/property-view@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/property-view/-/property-view-1.77.0.tgz#a92c5aec43c8cde7354393e95216d2b540fa37d7"
-  integrity sha512-ucclbDRG0PejMHHS3a21VwBkUvjeVreHMsKin0ngwkLvd0U/HKdL7tS05Fe1WX2G5SMAokJ5ZqJKPLVDw4dixQ==
+"@theia/property-view@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/property-view/-/property-view-1.77.1.tgz#512c43ced7ecaae5871e850c751b10a796ec6773"
+  integrity sha512-FgzOu4CV0euuSSbnCyXaAqo8lYb3iHpnHe9hn2VdJuISpXsms2k+SCRcRWObjgjHXa+34V9CE9/0QjW0VB+J/A==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/filesystem" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/filesystem" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/remote-wsl@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/remote-wsl/-/remote-wsl-1.77.0.tgz#da7c2c03659779b019014885c092675d1bd7f6d6"
-  integrity sha512-i2rgzDW+RsZyktSStEIHlpUk/9QdAFQblsecTtlw2V5IhD0paVSUGSrtR4ZN2kLJ8WrLoxc4Obgbz8iPf7F8VQ==
+"@theia/remote-wsl@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/remote-wsl/-/remote-wsl-1.77.1.tgz#bbcaa85a5ef83fba2f7280756d4a673c606756ea"
+  integrity sha512-82xOOghKQPZ5HMCrZSxcOvmGi0h8ozVIav3x4w6S+SXANc6KZ1gXgMI5Ov5xHM8pyJszkLbtxkzhKZDncP9AWQ==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/remote" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/remote" "1.77.1"
+    "@theia/workspace" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/remote@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/remote/-/remote-1.77.0.tgz#d9075ba2153adc111f648e4f5b9c578a049fdc14"
-  integrity sha512-DxlDOwPr5/hwf4tnGTIQX9bOIZvV9sFeri2gHJuyTTg54TsR3cU1ERYCcudSGkzNs2P6TiOyrTwMOoNSATyqyA==
+"@theia/remote@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/remote/-/remote-1.77.1.tgz#501d31f2547638600ada7253a96a1c386562cf37"
+  integrity sha512-aC55jIOq1yUQf4UBrLr+qP17WJcR5nD4I6BU+4gAuIMTxOL2BzoefnaIUDZlvGjxIqzqUDxr2AHVtGcnwUunpg==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/userstorage" "1.77.0"
-    "@theia/variable-resolver" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/userstorage" "1.77.1"
+    "@theia/variable-resolver" "1.77.1"
+    "@theia/workspace" "1.77.1"
     archiver "^5.3.2"
     express-http-proxy "^2.1.2"
     glob "^8.1.0"
@@ -2682,32 +2682,32 @@
     ssh2-sftp-client "^9.1.0"
     tslib "^2.8.1"
 
-"@theia/request@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/request/-/request-1.77.0.tgz#07d19b37df2fae607c761a11400d70e7ec0cc731"
-  integrity sha512-8EEv7sx6dFx9UXEErB+sdMpjQwhr1U8TV9MtT5+rBsp3pAxSsOIJVj6kQl/B7aqP61/YVv+a7RtTp5OCb6l7pw==
+"@theia/request@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/request/-/request-1.77.1.tgz#7a5ca079b402fe985eb5f8d3e87d41ed7388debe"
+  integrity sha512-h5z8l01dFbBRbpybMSqXCzTNP00e07lKx8xoyKuVc5yNJylc5jBrfWrhrf50JwGkF1U8nCtrL+WcAStpooTdmw==
   dependencies:
     tslib "^2.8.1"
     undici "^7.29.1"
 
-"@theia/scanoss@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/scanoss/-/scanoss-1.77.0.tgz#467016978e6c381059c261064d55bde5b18d78ab"
-  integrity sha512-d/fprUNC1mnfqYEKZIo6ZXjvx52liNZj6agQDXuRkNVrkZwSLoaxgOITp//XUcy0PiokoA6zJZH0BBmrsr25EA==
+"@theia/scanoss@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/scanoss/-/scanoss-1.77.1.tgz#9258bee7624a8c8fb23ebad80977d3bb0064161d"
+  integrity sha512-srwPdGCG2D5VEhXfQBTM6CVL54HiRc4r1eco3ZYjyvGdH31B5WZTmTyJIRn87XQl+45+4mfTYeJRF4XdrSdNkw==
   dependencies:
-    "@theia/core" "1.77.0"
+    "@theia/core" "1.77.1"
     scanoss "^0.40.2"
     tslib "^2.8.1"
 
-"@theia/scm@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/scm/-/scm-1.77.0.tgz#02b27667fb10f2066279e0da546e500ca7a77001"
-  integrity sha512-S8YZW39nHNPmB23UILHq7GI+fKMs7qI9UTdmxdIgLoonxyfbG1ZCtLiHe7hXcVYJHX6dxm428OAMVkCpzb+zVA==
+"@theia/scm@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/scm/-/scm-1.77.1.tgz#bdab56fc8512e5285d2beac499f1f68d2d5bd9b7"
+  integrity sha512-AFe5LZRYrGLiT9EDVwwqkN6/CxZFRM2KDVowkBjUtP7vK7e0kw3gpTTb9V6VtgYzEmBplsbYaxwo+wreCRzriA==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
     "@types/diff" "^5.2.3"
     diff "^5.2.2"
@@ -2716,81 +2716,81 @@
     ts-md5 "^1.3.1"
     tslib "^2.8.1"
 
-"@theia/search-in-workspace@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/search-in-workspace/-/search-in-workspace-1.77.0.tgz#ac57464024d5715ea6c73b87398f51b7f3d851e4"
-  integrity sha512-fg31lxRyTScly+nRWpiOiCY6KjBnL0rvHM8MKe9GUtQ/f4wjmaCg9o/uaYoKFV8VHUFQNKCDR27f+81TEflr7A==
+"@theia/search-in-workspace@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/search-in-workspace/-/search-in-workspace-1.77.1.tgz#66471bc0697f12765d8357bef9577fb1676eed10"
+  integrity sha512-a5cABfC5NEsj220FrjC3my2kCMWH3tqlbteQ45hT2jDYq3oqySMl9N2fRDd0S2SelP+YTRi7KfS4i8OhSqD5Rg==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/navigator" "1.77.0"
-    "@theia/process" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/navigator" "1.77.1"
+    "@theia/process" "1.77.1"
+    "@theia/workspace" "1.77.1"
     "@vscode/ripgrep" "^1.18.0"
     minimatch "^10.2.6"
     react-textarea-autosize "^8.5.9"
     tslib "^2.8.1"
 
-"@theia/secondary-window@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/secondary-window/-/secondary-window-1.77.0.tgz#ace50b8611de839be45c844f6bd98f02911a8dc7"
-  integrity sha512-GRg9fDsCPrbodCcO8+e1sIwRfekCGZhe1paZkiu6SLjA7lsrhmVKWTudwCY1KpjeMpQ9dJMxOgjEwUvZGCTNvg==
+"@theia/secondary-window@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/secondary-window/-/secondary-window-1.77.1.tgz#8d405114a2faba90f9565fc3ff1a70204909f652"
+  integrity sha512-2WCuSiXq9Mb2774dAVeurVcZ3yLQpl0gN75jY3sSSjDGkYSHsaq+m5HtrkxyX2vVAUOF07ARH2wPKG/yJNkDqw==
   dependencies:
-    "@theia/core" "1.77.0"
+    "@theia/core" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/task@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/task/-/task-1.77.0.tgz#01ad9761971d1cf51aed3021a7f9e3d41cd2e73f"
-  integrity sha512-EgiI+Xj95v/SI1CFWgLBOjDIYhbC/JoQOlU7Lh/Q6GCg1kT8cwKbFnY3+JAf/r4IdHW/Snm2CMHhvtnJaBbRSg==
+"@theia/task@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/task/-/task-1.77.1.tgz#4ad26920229cc877f9addd5b5edb86ab0d44fc3f"
+  integrity sha512-9nYgoO7mQUqKeQD8lfQJPQgK2inkGi9enfxxc246l/QQmqmxby73hr4h09s3DOMqDMzmbTbstdQ1EBNEwJvaCQ==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/markers" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/markers" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/process" "1.77.0"
-    "@theia/terminal" "1.77.0"
-    "@theia/userstorage" "1.77.0"
-    "@theia/variable-resolver" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/process" "1.77.1"
+    "@theia/terminal" "1.77.1"
+    "@theia/userstorage" "1.77.1"
+    "@theia/variable-resolver" "1.77.1"
+    "@theia/workspace" "1.77.1"
     async-mutex "^0.3.2"
     jsonc-parser "^3.3.1"
     p-debounce "^2.1.0"
     tslib "^2.8.1"
 
-"@theia/telemetry@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/telemetry/-/telemetry-1.77.0.tgz#c11dd096573f9b1d3c17555e22f66df54f278437"
-  integrity sha512-wDu1FJrpqWw1RMxuF2cDut3MQTsMTZ/kTxpYA7LphiI29D0c2f+kp3Jlz6ix+HyG+N1UPV7b/W1CT0BhTy6NXA==
+"@theia/telemetry@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/telemetry/-/telemetry-1.77.1.tgz#1964e1efb0825b3f97a7bd417cbe40746f58d17c"
+  integrity sha512-DT+lRrM5ijxni7C0opI7nJZfdwlM+AqubChmEIRDlZY7a2Jht0Chik5i6LxgDbn5X2sEyC/Vgng5VXtfnWRfjg==
   dependencies:
-    "@theia/core" "1.77.0"
+    "@theia/core" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/terminal-manager@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/terminal-manager/-/terminal-manager-1.77.0.tgz#399c61c35625632a14de4c0012ba8988727718fb"
-  integrity sha512-zPg+W38SKcPhkXvjIClULiFmeJrC6Hnq5M3c4NQKVTzlcEId0a0CNelLijF9qyRdGY2jKaJ0+9wqfrASDYNKqg==
+"@theia/terminal-manager@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/terminal-manager/-/terminal-manager-1.77.1.tgz#b2e70df22f35bb8d0ab899bd8a4b1732c73096d5"
+  integrity sha512-uWcEeLNFqqMYaCZFdMc8Xlzy47JwSZhnxpA5L1yxWe3EPXITv8pYAlexqvE+0dL4neSVy40pi9BcpksjoesKyg==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/preferences" "1.77.0"
-    "@theia/terminal" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/preferences" "1.77.1"
+    "@theia/terminal" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/terminal@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/terminal/-/terminal-1.77.0.tgz#5dabcff3c5e0630f3dfa814be88f0505c56fa2ff"
-  integrity sha512-yZ1mQhHZ/iGTjvzFQpzRDxySJjlc+1zdXXckr6sdbj6tCuOG9v0SLffd4z26rH2oFpeOJjxNaJHW1Jm93P1JCA==
+"@theia/terminal@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/terminal/-/terminal-1.77.1.tgz#e485b9f218d0b166fc8b18c958ea7b6a00e6af3f"
+  integrity sha512-uQBTveBJOVWFbmDw0pBu+W9Gpq1thvB5ZWSI6/jGr2i+bh4LAi6udim5A5mtJ2Zuee6L9yjB9EHd2ERtNqldkg==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/file-search" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/process" "1.77.0"
-    "@theia/variable-resolver" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/file-search" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/process" "1.77.1"
+    "@theia/variable-resolver" "1.77.1"
+    "@theia/workspace" "1.77.1"
     p-debounce "^2.1.0"
     tslib "^2.8.1"
     xterm "^5.3.0"
@@ -2798,102 +2798,102 @@
     xterm-addon-search "^0.13.0"
     xterm-addon-webgl "^0.16.0"
 
-"@theia/test@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/test/-/test-1.77.0.tgz#d602a9949b2082845d5d8b1c3803d002c43a3379"
-  integrity sha512-vp6KKJLkZ7nIay097k4pO3UjVpoHaSXL5XMqIh1iImaKtfZVV2OO4Ww0Va4Rj1hElBRZQw5aG3EBdqZ5PlSOww==
+"@theia/test@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/test/-/test-1.77.1.tgz#5cfd333358a4ca19d32fb110153d7949b1ff3fcd"
+  integrity sha512-gpdSBP1P7kuseZzVVjpNGtW0pIwQusD6IXnE+D7o2goYMyCBdOY413aunEYf/ZsVAf7Q0xMJ5SCzb/jzNrNdZg==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/navigator" "1.77.0"
-    "@theia/terminal" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/navigator" "1.77.1"
+    "@theia/terminal" "1.77.1"
     p-debounce "^2.1.0"
     tslib "^2.8.1"
     xterm "^5.3.0"
     xterm-addon-fit "^0.8.0"
 
-"@theia/timeline@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/timeline/-/timeline-1.77.0.tgz#bc07589e7f95976c5617452c23d236e1117a76ce"
-  integrity sha512-dFjdFTD1honJH+IOEWrnZ/iZhTGG8yc++WjCV3wvSvMnziWc5qMQrgTehoU6ztUMMRYkCpSTfEMg45jUw4jpKw==
+"@theia/timeline@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/timeline/-/timeline-1.77.1.tgz#104f7a71b545a1722c4d103e8cd853e0e9d9101d"
+  integrity sha512-YmZLxfp138MJd4S/nhy8l+buX+7j9RBb/jGGiYHllnj8U3iD2sVR7ZPJE1QaoG84Apf0lO30NUL92+nKWDZ25Q==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/navigator" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/navigator" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/toolbar@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/toolbar/-/toolbar-1.77.0.tgz#793b55bd89e458845d319baf27c9c41fecbd4416"
-  integrity sha512-9NSqPdp8lHXXGq0KfV5y8lKM2tQNHyeDOXsAmxOBEUqmuMkpT0NtG49FHu1PXA0kYSb0Bscl6ly862zixI+ppA==
+"@theia/toolbar@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/toolbar/-/toolbar-1.77.1.tgz#15cdc11d2aff624214b943aa8d830ca18b6247ba"
+  integrity sha512-fIgT7SKtVTPlF56VdA4uqfK7y8JY0Fmgh8EPVKU6z26Q+2GkhB6BEobXr71s51RMawZl8NjT5B7s47fCF1kR+A==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
-    "@theia/file-search" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/monaco" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
+    "@theia/file-search" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/monaco" "1.77.1"
     "@theia/monaco-editor-core" "1.108.201"
-    "@theia/search-in-workspace" "1.77.0"
-    "@theia/userstorage" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/search-in-workspace" "1.77.1"
+    "@theia/userstorage" "1.77.1"
+    "@theia/workspace" "1.77.1"
     ajv "^6.15.0"
     jsonc-parser "^3.3.1"
     perfect-scrollbar "1.5.5"
     tslib "^2.8.1"
 
-"@theia/typehierarchy@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/typehierarchy/-/typehierarchy-1.77.0.tgz#fd093a7a6f6ab9f37388cee67334db3129f9d146"
-  integrity sha512-S1AWigfxdLQXsFHyFg0HLDl8UV5wqwzrom0QChtVrUivPqhNbzN+QkxD6oFCztuGRjzxnAcOZu4HXnfNpMhFyA==
+"@theia/typehierarchy@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/typehierarchy/-/typehierarchy-1.77.1.tgz#d0c8294637a7475017c9d881b987a6a07524a5d7"
+  integrity sha512-FHFJaif1eHakC0I67jZpxN/zlNbArdJUen1ZKNwrwXJWEa9Sif71VErcStIs4ENDstQm8z9z8j2HkEnefUoWGw==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/editor" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/editor" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/userstorage@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/userstorage/-/userstorage-1.77.0.tgz#542bbaa6f21b519d676b5a692d2a9a9837d86d8d"
-  integrity sha512-0uSr7KRe6euB4Guqy8MkBPRHKBt2GNnE2UhtxUxfjagr23ogdK2kosShrTBa3Jxl8WYpMrcoYf1WD122tooVlw==
+"@theia/userstorage@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/userstorage/-/userstorage-1.77.1.tgz#48d2a774b3d981de418005463b9d2badc31424f7"
+  integrity sha512-BHaHqPnQlm08ly14mt6ExxmM4n+RSkoh+RVmDDi8ILuYSCde4hhlew8tfycOLK20Tj3t2qRoveaDhmrIipzTiQ==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/filesystem" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/filesystem" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/variable-resolver@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/variable-resolver/-/variable-resolver-1.77.0.tgz#25922d46feeb609723dc797716a34edf04ed55f7"
-  integrity sha512-e025HM+srqDxbzI0+slHDY1AvIfAxy5+qTzcQ9t8+JfsTp6DHOsQa23w140AMT56n6R0De5C1ML6zXAasj//RQ==
+"@theia/variable-resolver@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/variable-resolver/-/variable-resolver-1.77.1.tgz#c0ff08924b86c872e328f8ff39713a2fe4e9cd45"
+  integrity sha512-Eg3lPprkbyhy/F3K4aockfjhFPEc8XYztU4fE0IpvTPwNBqMSF684vUexVuIh4nAED+nhxf4sd7XDHibz0MWag==
   dependencies:
-    "@theia/core" "1.77.0"
+    "@theia/core" "1.77.1"
     tslib "^2.8.1"
 
-"@theia/vsx-registry@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/vsx-registry/-/vsx-registry-1.77.0.tgz#f1a81285d58ba67902312a8a87d163b26fea905e"
-  integrity sha512-RZ2HtjHeiz1wlp/Np5B6qPwFDhFCfjRB9Eif1QUiBRSb7G/Pw/QU2C8VYpzdCBmHzMcmqgJi6fFu8BKHhAx5/g==
+"@theia/vsx-registry@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/vsx-registry/-/vsx-registry-1.77.1.tgz#f88033058cdda3ad2baee36d8fc959c4eb4be8c3"
+  integrity sha512-l22WeyMdpwpLYy/QDWNj4UkMSAFih+Soh2/J6OXlAPIBHUwt9rgSOBHO8nf/jjDo7PWYxXkInfbvJhFIhhuMEw==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/navigator" "1.77.0"
-    "@theia/ovsx-client" "1.77.0"
-    "@theia/plugin-ext" "1.77.0"
-    "@theia/plugin-ext-vscode" "1.77.0"
-    "@theia/preferences" "1.77.0"
-    "@theia/workspace" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/navigator" "1.77.1"
+    "@theia/ovsx-client" "1.77.1"
+    "@theia/plugin-ext" "1.77.1"
+    "@theia/plugin-ext-vscode" "1.77.1"
+    "@theia/preferences" "1.77.1"
+    "@theia/workspace" "1.77.1"
     limiter "^2.1.0"
     luxon "^2.5.2"
     p-debounce "^2.1.0"
     semver "^7.8.5"
     tslib "^2.8.1"
 
-"@theia/workspace@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/workspace/-/workspace-1.77.0.tgz#a8d8efc3fe467f5be5c9f27d1defb03286dad791"
-  integrity sha512-q/dLZyYuwAc0P4NXoIQAMgg7jHp8TFbW0M8FnYP/5zNMyM1KdwZDjhyIV6c5SrepE5W63lCKSZtDL/c0/s3BGQ==
+"@theia/workspace@1.77.1":
+  version "1.77.1"
+  resolved "https://registry.yarnpkg.com/@theia/workspace/-/workspace-1.77.1.tgz#f0703b76631dfaa3729b9ad0f95f5b643d74be0c"
+  integrity sha512-mvx76jiTw6ckNPQRz8YDAWur0sKGwv8Z+HlBhRS7fJdgFdSR8WFmm3PuwRJ7TGbtIH2eFoZEYNze3sq7tNZXlA==
   dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/variable-resolver" "1.77.0"
+    "@theia/core" "1.77.1"
+    "@theia/filesystem" "1.77.1"
+    "@theia/variable-resolver" "1.77.1"
     jsonc-parser "^3.3.1"
     tslib "^2.8.1"
     valid-filename "^2.0.1"
@@ -6617,10 +6617,10 @@ electron-window@^0.8.0:
   dependencies:
     is-electron-renderer "^2.0.0"
 
-electron@44.9.1:
-  version "44.9.1"
-  resolved "https://registry.yarnpkg.com/electron/-/electron-44.9.1.tgz#fcc94888711c895fef93fa18474c0074df627976"
-  integrity sha512-x/tECFFDa2OFNjMObFH0EGKWrCnFZPOR1wP2iMIVt0STecGl8FmDXdaiaryY0kf8mtw9kSLP2yK8dfdaWkfDmw==
+electron@45.4.1:
+  version "45.4.1"
+  resolved "https://registry.yarnpkg.com/electron/-/electron-45.4.1.tgz#88f4dd2a9856cccb344e2100da1f92a308fee2a0"
+  integrity sha512-DjsJ/eQhovkjf1vYFFyh5GB8NMx+L5bdYaonvGOlWselg3DQ0fwIF0N/+2hrPsoS4whmmNswh21ym/8dgt1y5Q==
   dependencies:
     "@electron-internal/extract-zip" "^1.0.1"
     "@electron/get" "^5.0.0"
