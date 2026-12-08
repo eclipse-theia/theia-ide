@@ -11,7 +11,7 @@ import * as fs from 'fs';
 import * as jsyaml from 'js-yaml';
 import * as path from 'path';
 import { hideBin } from 'yargs/helpers';
-import yargs from 'yargs/yargs';
+import yargs from 'yargs';
 
 const argv = yargs(hideBin(process.argv))
     .option('executable', { alias: 'e', type: 'string', default: 'TheiaIDE.AppImage', description: 'The executable for which the checksum needs to be updated' })

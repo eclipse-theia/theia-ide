@@ -5,16 +5,15 @@
   "description": "Eclipse Theia IDE Updater",
   "type": "module",
   "dependencies": {
-    "@theia/core": "1.78.0-next.47",
-    "@theia/output": "1.78.0-next.47",
-    "@theia/preferences": "1.78.0-next.47",
+    "@theia/core": "1.78.0-next.72.sha-f2a220474",
+    "@theia/output": "1.78.0-next.72.sha-f2a220474",
+    "@theia/preferences": "1.78.0-next.72.sha-f2a220474",
     "builder-util-runtime": "9.7.0",
     "electron-log": "^4.4.8",
     "electron-updater": "6.8.9"
   },
   "devDependencies": {
     "rimraf": "^2.7.1",
-    "tslint": "^5.20.1",
     "typescript": "~5.9.3"
   },
   "theiaExtensions": [
@@ -42,8 +41,8 @@
   "scripts": {
     "clean": "rimraf lib *.tsbuildinfo",
     "build": "tsc -b",
-    "lint": "eslint --ext js,jsx,ts,tsx src",
-    "lint:fix": "eslint --ext js,jsx,ts,tsx src --fix",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
     "update:theia": "ts-node ../../scripts/update-theia-version.ts",
     "update:next": "ts-node ../../scripts/update-theia-version.ts next"
   },

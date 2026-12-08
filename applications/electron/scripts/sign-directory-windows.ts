@@ -11,7 +11,7 @@ import child_process from 'child_process';
 import fs from 'fs';
 import path from 'path';
 import { hideBin } from 'yargs/helpers';
-import yargs from 'yargs/yargs';
+import yargs from 'yargs';
 import { formatBytes, replaceWithSigned, walkFiles } from './sign-utils';
 
 /**
