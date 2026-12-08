@@ -8,7 +8,7 @@
  ********************************************************************************/
 
 import { hideBin } from 'yargs/helpers';
-import yargs from 'yargs/yargs';
+import yargs from 'yargs';
 import path from 'path';
 import fs from 'fs';
 import child_process from 'child_process';
@@ -86,7 +86,7 @@ function findBinariesToSign(dirPath: string): string[] {
     });
 }
 
-const signFile = (file: string) => {
+const signFile = (file: string): void => {
     const stat = fs.lstatSync(file);
     const mode = stat.isFile() ? stat.mode : undefined;
 

@@ -18,9 +18,8 @@
     "src"
   ],
   "dependencies": {
-    "@theia/core": "1.78.0-next.47",
-    "@vscode/sudo-prompt": "9.3.2",
-    "body-parser": "^1.20.9"
+    "@theia/core": "1.78.0-next.72.sha-f2a220474",
+    "@vscode/sudo-prompt": "9.3.2"
   },
   "devDependencies": {
     "rimraf": "^2.7.1",
@@ -29,8 +28,8 @@
   "scripts": {
     "clean": "rimraf lib *.tsbuildinfo",
     "build": "tsc -b",
-    "lint": "eslint --ext js,jsx,ts,tsx src",
-    "lint:fix": "eslint --ext js,jsx,ts,tsx src --fix",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
     "watch": "tsc -w",
     "update:theia": "ts-node ../../scripts/update-theia-version.ts",
     "update:next": "ts-node ../../scripts/update-theia-version.ts next"

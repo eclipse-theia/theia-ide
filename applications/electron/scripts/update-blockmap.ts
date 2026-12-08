@@ -8,7 +8,7 @@
  ********************************************************************************/
 
 import { hideBin } from 'yargs/helpers';
-import yargs from 'yargs/yargs';
+import yargs from 'yargs';
 import { buildBlockMap } from 'app-builder-lib/out/targets/blockmap/blockmap';
 import { rmSync } from 'fs';
 import * as path from 'path';

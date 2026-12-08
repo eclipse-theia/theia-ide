@@ -8,9 +8,8 @@
  ********************************************************************************/
 
 import { BackendApplicationContribution } from '@theia/core/lib/node/backend-application';
-import { Application, Router, Request, Response } from '@theia/core/shared/express';
+import { Application, Router, Request, Response, json } from '@theia/core/shared/express';
 import { inject, injectable } from '@theia/core/shared/inversify';
-import bodyParser from 'body-parser';
 import { EnvVariablesServer } from '@theia/core/lib/common/env-variables';
 import { getStorageFilePath } from './launcher-util.js';
 import * as fs from '@theia/core/shared/fs-extra';
@@ -37,7 +36,7 @@ export class TheiaDesktopFileServiceEndpoint implements BackendApplicationContri
         const router = Router();
         router.put('/', (request, response) => this.createOrUpdateDesktopfile(request, response));
         router.get('/state', (request, response) => this.getState(request, response));
-        app.use(bodyParser.json());
+        app.use(json());
         app.use(TheiaDesktopFileServiceEndpoint.PATH, router);
     }
 
@@ -86,13 +85,14 @@ export class TheiaDesktopFileServiceEndpoint implements BackendApplicationContri
     }
 
     protected async createOrUpdateDesktopfile(request: Request, response: Response): Promise<void> {
-        const { applicationName, uriScheme } = request.body;
+        const body = request.body ?? {};
+        const { applicationName, uriScheme } = body;
         if (typeof applicationName !== 'string' || typeof uriScheme !== 'string') {
             response.status(400).json({ error: 'applicationName and uriScheme are required' });
             return;
         }
-        const createOrUpdate: boolean = !!request.body.create;
-        const createUrlHandler: boolean = request.body.createUrlHandler !== false;
+        const createOrUpdate: boolean = !!body.create;
+        const createUrlHandler: boolean = body.createUrlHandler !== false;
         const appId = this.getAppId(applicationName);
 
         const storageFile = await getStorageFilePath(this.envServer, TheiaDesktopFileServiceEndpoint.STORAGE_FILE_NAME);

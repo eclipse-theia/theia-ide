@@ -161,7 +161,7 @@ export function renderUpdates(props: BrandingProps): React.ReactNode {
  * rather than only the individual sections keeps the two from drifting apart as sections come and go.
  */
 export function renderBrandingSections(props: BrandingProps): React.ReactNode {
-    const row = (content: React.ReactNode) => <div className='flex-grid'><div className='col'>{content}</div></div>;
+    const row = (content: React.ReactNode): React.ReactNode => <div className='flex-grid'><div className='col'>{content}</div></div>;
     const updates = renderUpdates(props);
     return <React.Fragment>
         {row(renderWhatIs(props.windowService))}

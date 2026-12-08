@@ -9,8 +9,7 @@
 
 import { inject, injectable } from '@theia/core/shared/inversify';
 import { BackendApplicationContribution } from '@theia/core/lib/node/backend-application';
-import { Application, Router, Request, Response } from '@theia/core/shared/express';
-import bodyParser from 'body-parser';
+import { Application, Router, Request, Response, json } from '@theia/core/shared/express';
 import { ILogger } from '@theia/core/lib/common';
 import { EnvVariablesServer } from '@theia/core/lib/common/env-variables';
 import * as sudo from '@vscode/sudo-prompt';
@@ -41,7 +40,7 @@ export class TheiaLauncherServiceEndpoint implements BackendApplicationContribut
         const router = Router();
         router.put('/', (request, response) => this.createLauncher(request, response));
         router.get('/state', (request, response) => this.getState(request, response));
-        app.use(bodyParser.json());
+        app.use(json());
         app.use(TheiaLauncherServiceEndpoint.PATH, router);
     }
 
@@ -135,13 +134,14 @@ setsid -f ${t} "$@" >> ${l} 2>&1 < /dev/null
         return logFileUri.path.fsPath();
     }
 
-    private async createLauncher(request: Request, response: Response): Promise<void> {
-        const { uriScheme } = request.body;
+    protected async createLauncher(request: Request, response: Response): Promise<void> {
+        const body = request.body ?? {};
+        const { uriScheme } = body;
         if (typeof uriScheme !== 'string') {
             response.status(400).json({ error: 'uriScheme is required' });
             return;
         }
-        const shouldCreateLauncher: boolean = !!request.body.create;
+        const shouldCreateLauncher: boolean = !!body.create;
         const launcher = `/usr/local/bin/${uriScheme}`;
         const sudoPromptName = uriScheme === 'theia-next' ? 'Theia IDE Next' : 'Theia IDE';
         const target = process.env.APPIMAGE;
