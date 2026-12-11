@@ -44,10 +44,12 @@ jobs:
         with:
           fetch-depth: 0 # To fetch all history for all branches and tags. (Will be required for caching with lerna: https://github.com/markuplint/markuplint/pull/111)
 
-      - name: Use Node.js ${{ matrix.node }}
+      # Pin Node.js on Windows to 24.22.3 (npm 11.19.1) to work around an npx/cmd.exe regression
+      # introduced in npm 11.21.x (bundled with Node.js 24.23.0): https://github.com/npm/cli/issues/10344
+      - name: Use Node.js ${{ runner.os == 'Windows' && '24.22.3' || matrix.node }}
         uses: actions/setup-node@6044e13b5dc448c55e2357c09f80417699197238 # v6.2.0
         with:
-          node-version: ${{ matrix.node }}
+          node-version: ${{ runner.os == 'Windows' && '24.22.3' || matrix.node }}
           registry-url: "https://registry.npmjs.org"
 
       - name: Use Python 3.13
