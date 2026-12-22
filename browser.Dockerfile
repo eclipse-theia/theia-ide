@@ -38,10 +38,15 @@ RUN chmod g+rw /home && \
     chown -R theia:theia /home/theia && \
     chown -R theia:theia /home/project;
 
-# Install required tools for application: Temurin JDK, JDK, SSH, Bash, Maven
+# Install required tools for application: Temurin JDK, SSH, Bash, Maven
+# Debian bookworm does not provide JDK 25, so it is installed from the Adoptium repository
 # Node is already available in base image
-RUN apt-get update && apt-get install -y wget apt-transport-https && \
-    apt-get update && apt-get install -y git openssh-client openssh-server bash libsecret-1-0 openjdk-17-jdk maven && \
+RUN apt-get update && apt-get install -y wget ca-certificates && \
+    mkdir -p /etc/apt/keyrings && \
+    wget -qO /etc/apt/keyrings/adoptium.asc https://packages.adoptium.net/artifactory/api/gpg/key/public && \
+    chmod 644 /etc/apt/keyrings/adoptium.asc && \
+    echo "deb [signed-by=/etc/apt/keyrings/adoptium.asc] https://packages.adoptium.net/artifactory/deb $(. /etc/os-release && echo "$VERSION_CODENAME") main" > /etc/apt/sources.list.d/adoptium.list && \
+    apt-get update && apt-get install -y git openssh-client openssh-server bash libsecret-1-0 temurin-25-jdk maven && \
     apt-get purge -y wget && \
     apt-get clean
 
